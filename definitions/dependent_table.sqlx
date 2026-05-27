@@ -1,0 +1,9 @@
+config {
+  type: "table",
+  description: "This table should not be created because of the source assertion failure",
+ 
+}
+
+SELECT *
+FROM ${ref("source")}
+WHERE fruit = "apples"
